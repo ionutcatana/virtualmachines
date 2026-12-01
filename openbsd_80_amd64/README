@@ -1,2 +1,2 @@
-Tested on Debian 13.6.
+Tested on Debian 13.8
 Required packages: qemu-system-x86 qemu-utils wget
