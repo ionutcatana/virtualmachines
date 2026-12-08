@@ -1,0 +1,2 @@
+Tested on Debian 13.8
+Required packages: qemu-system-arm qemu-efi-aarch64 wget

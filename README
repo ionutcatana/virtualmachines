@@ -1,1 +1,8 @@
-OPENBSD 8.X VM scripts and configurations
+        collection of VM scripts and configurations
+┌───────────────────────┬───────────┬───────────┬───────────┐
+│   Operating system    │   x86_64  │   aarch64 │   riscv64 │
+├───────────────────────┼───────────┼───────────┼───────────┤
+│   OpenBSD 8.0         │       YES │        NO │       YES │
+├───────────────────────┼───────────┼───────────┼───────────┤
+│   PureDarwin          │       YES │       YES │        NO │
+└───────────────────────┴───────────┴───────────┴───────────┘
